@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi!🤗 I'm Golden_Hoe</h1>
-  <h5>大一学生、业余Python/Kotlin开发者，在开源社区享有“GoldenHoe是谁啊没听说过”的盛名。</h5>
-  <h3>♿冲刺♿冲刺♿冲</h3>
+  <h5>大一学生、业余Python/Kotlin开发者，在开源社区享有“GoldenHoe是谁啊没听说过”的盛名。<br>A college freshman and amateur Python/Kotlin developer, renowned in the open-source community as "Who the heck is GoldenHoe? Never heard of him."</h5>
+  <h3>♿冲刺♿冲刺♿冲<br>♿OTTO♿</h3>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=74F7D8&width=435&lines=Hi!+I'm+GoldenHoe!;You+can+find+me+anywhere+(%3F" alt="Typing SVG" /></a>
 </div>
 
@@ -16,29 +16,30 @@
 
 ![1](https://github.com/user-attachments/assets/a9b48eea-8a64-4a39-ad75-6b58b472061e)
 
-### 年龄
+### 年龄/Age
 <img width="695" height="71" alt="image" src="https://github.com/user-attachments/assets/d062f3ec-a33f-4b4e-a5df-9d16e7caf217" />
 
-### 性别
+### 性别/Gender
 >男
-### 居住地🌏
->蜀地四水汇流之处，天府之芯，锦城是也。  
-### 成分😎
+### 居住地/Place of residence🌏
+>蜀地四水汇流之处，天府之芯，锦城是也。
+>Chengdu, Sichuan
+### 成分/About Me😎
 #### 技术栈
-**语言**  
+**语言/Programming Language**  
 [![Lang](https://skillicons.dev/icons?i=python,kotlin,css,html,md&theme=light)](https://skillicons.dev)  
 
-正在学习   
+正在学习/Learning   
 [![Learning](https://skillicons.dev/icons?i=mysql&theme=light)](https://skillicons.dev)  
 
-**库**  
+**库/Libs**  
 [![Lib](https://skillicons.dev/icons?i=ktor,qt,pytorch,materialdesign&theme=light)](https://skillicons.dev)
 
-#### 开发工具
+#### 开发工具/Dev Tools
 **IDEs**  
 [![Dev Tools](https://skillicons.dev/icons?i=androidstudio,idea,pycharm,visualstudio,vscode&theme=light)](https://skillicons.dev)  
 
-### 你能在什么地方找到随机出现的Golden_Hoe
+### 你能在什么地方找到随机出现的Golden_Hoe/Where Can You Find Me?
 >Bilibili(Golden_Hoe)
 >
 >X(@Leo167120)
@@ -47,11 +48,11 @@
 >
 >Discord(@shiroko1024)
 
-## 顺带一提
+## 顺带一提/btw
 给我玩明日方舟😡🫵
 ![Arknights_Account](./images/aknac.png)
 
-## 以及
+## 以及/although
 > [!NOTE]
 > 头像来源：X：@KoiKoai13
 
