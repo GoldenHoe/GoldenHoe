@@ -20,7 +20,7 @@
 <img width="695" height="71" alt="image" src="https://github.com/user-attachments/assets/d062f3ec-a33f-4b4e-a5df-9d16e7caf217" />
 
 ### 性别/Gender
->男
+>男/M
 ### 居住地/Place of residence🌏
 >蜀地四水汇流之处，天府之芯，锦城是也。
 >Chengdu, Sichuan
